@@ -1,0 +1,9 @@
+{
+  "id": "wakatime",
+  "name": "WakaTime",
+  "description": "Track the time your Paseo agents spend coding in WakaTime, per project and file.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.19.3"
+  }
+}
